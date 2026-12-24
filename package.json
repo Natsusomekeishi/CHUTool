@@ -44,5 +44,6 @@
     "build:ios-sim": "eas build --platform ios --profile simulator --non-interactive",
     "build:testflight": "eas build --platform ios --profile testflight && eas submit --platform ios --profile testflight --latest"
   },
-  "private": true
+  "private": true,
+  "license": "GPL-3.0-only"
 }
